@@ -6,7 +6,7 @@ Josias</a></h1>
 
 - 🤝 I’m available for freelancing.
 
-- 🌱 I’m currently learning Java y a futuro quiero aprender tecnologias como vue.js y react.
+- 🌱 I’m currently learning Python y a futuro quiero aprender tecnologias como .NET y Flutter.
 
 - 📫 How to reach me **benitezjosias27@gmail.com**
 
